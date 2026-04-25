@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-security-auth",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "security_auth",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "kenryu42-claude-code-safety-net",
+      "source": {
+        "source": "github",
+        "repo": "kenryu42/claude-code-safety-ne"
+      },
+      "description": "AI safety hook that intercepts destructive git and filesystem commands before execution. Essential for developers using Claude Code agents to prevent accidental data loss.",
+      "category": "security_auth",
+      "tags": [
+        "code-safety",
+        "git-protection",
+        "agent-guard",
+        "safety",
+        "git",
+        "filesystem",
+        "destructive-commands",
+        "protection"
+      ]
+    },
+    {
+      "name": "scalekit-inc-claude-auth-skill",
+      "source": {
+        "source": "github",
+        "repo": "scalekit-inc/claude-auth-skill"
+      },
+      "description": "Claude skill for implementing Scalekit authentication in web applications, including framework templates and security best practices.",
+      "category": "security_auth",
+      "tags": [
+        "auth-integration",
+        "security",
+        "web-development",
+        "authentication",
+        "scalekit",
+        "web-apps",
+        "integration"
+      ]
+    },
+    {
+      "name": "veelenga-aws-sso-mcp",
+      "source": {
+        "source": "github",
+        "repo": "veelenga/aws-sso-mcp"
+      },
+      "description": "MCP server for AWS Single Sign-On integration.",
+      "category": "security_auth",
+      "tags": [
+        "aws-integration",
+        "auth",
+        "aws",
+        "sso",
+        "mcp",
+        "authentication"
+      ]
+    },
+    {
+      "name": "clerk-skills",
+      "source": {
+        "source": "github",
+        "repo": "clerk/skills"
+      },
+      "description": "Skill providing best practices and patterns for integrating Clerk authentication into Next.js applications.",
+      "category": "security_auth",
+      "tags": [
+        "auth-integration",
+        "nextjs-patterns",
+        "web-development",
+        "clerk",
+        "nextjs",
+        "authentication",
+        "patterns",
+        "integration"
+      ]
+    },
+    {
+      "name": "d4rkninja-code-guardian",
+      "source": {
+        "source": "github",
+        "repo": "d4rkNinja/code-guardian"
+      },
+      "description": "Security and code quality monitoring tool for Claude Code development.",
+      "category": "security_auth",
+      "tags": [
+        "security",
+        "code-quality",
+        "monitoring",
+        "guardian"
+      ]
+    },
+    {
+      "name": "snhrm-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "snhrm/claude-plugin"
+      },
+      "description": "Plugin that checks frontend dependencies for EOL status and security risks. Identifies packages nearing or past end-of-life support.",
+      "category": "security_auth",
+      "tags": [
+        "security-scanning",
+        "dependency-analysis",
+        "vulnerability-detection",
+        "dependencies",
+        "security",
+        "eol",
+        "packages",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "name": "hirokazu-kobayashi-koba-hiro-idp-server",
+      "source": {
+        "source": "github",
+        "repo": "hirokazu-kobayashi-koba-hiro/idp-server"
+      },
+      "description": "Develops and maintains Identity Provider (IDP) server management APIs. Supports system-level and organizational APIs, resource management, and permission models.",
+      "category": "security_auth",
+      "tags": [
+        "identity-management",
+        "api-development",
+        "access-control",
+        "idp",
+        "identity",
+        "api",
+        "control-plane",
+        "authentication"
+      ]
+    }
+  ]
+}
